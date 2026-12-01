@@ -60,10 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-📦 在 quyansiyuanwang/Quyan-AppServer 完成 PR #422、#423、#424、#425 的创建与合并，四个 PR 均已合入
+📌 在 TunneldeDev/Tunnelde 创建分支 codex/refactor-file-boundaries，并新建 PR #618、#619、#620、#621、#622、#623，其中 PR #619 已合并、#620 关闭后重开
 
-🌿 在 TunneldeDev/Tunnelde 创建四个分支：codex/monitor-dashboard-layout、codex/file-interaction-fixes、codex/fix-network-quality-measurement、codex/file-browser-window-fixes
-✅ 在 TunneldeDev/Tunnelde 完成 PR #583 的创建与合并
+📌 围绕 Issue #468 多次同步状态：PR #618 以 dev@76ee0d4f 为基线更新至 d17b6985，PR #621 更新至 cfead2be 且 exact-head CI [46587321990] 全部通过
+
+📌 提交 PR #622（feat(plugins): isolate factoryless/legacy 方向）和 PR #623（test(qa): validate native panel acceptance），均作为独立 PR 挂到 Issue #468
+
+📌 在 TunneldeDev/Tunnelde 创建分支 codex/fix-native-monitor-sampling 与 deps/russh-0.65.4
+
+📌 在 quyansiyuanwang/Quyan-AppServer 合并 PR #428，并新建 PR #429
 <!-- ACTIVITY_END -->
 
 ---
@@ -93,7 +98,7 @@ const developer = {
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=quyansiyuanwang&color=58A6FF&style=flat-square)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-November%202026-58A6FF?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-58A6FF?style=flat-square)
 
 ⭐️ From [quyansiyuanwang](https://github.com/quyansiyuanwang)
 
