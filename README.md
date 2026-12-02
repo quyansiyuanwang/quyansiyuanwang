@@ -52,7 +52,7 @@ const developer = {
 ## 📊 GitHub Stats
 
 <!-- STATS_START -->
-📊 56 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
+📊 57 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
 <!-- STATS_END -->
 
 ---
@@ -60,15 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-📌 在 TunneldeDev/Tunnelde 创建分支 codex/refactor-file-boundaries，并新建 PR #618、#619、#620、#621、#622、#623，其中 PR #619 已合并、#620 关闭后重开
+📦 在 TunneldeDev/Tunnelde 创建 deps/integrate-610-616 分支，并合并 PR #627、#625、#623、#622、#621、#620、#618
 
-📌 围绕 Issue #468 多次同步状态：PR #618 以 dev@76ee0d4f 为基线更新至 d17b6985，PR #621 更新至 cfead2be 且 exact-head CI [46587321990] 全部通过
+🔀 在 TunneldeDev/Tunnelde 创建并合并 PR #627 和 #625，另于 TunneldeDev/Tunnelde-hub 创建并合并 PR #125
 
-📌 提交 PR #622（feat(plugins): isolate factoryless/legacy 方向）和 PR #623（test(qa): validate native panel acceptance），均作为独立 PR 挂到 Issue #468
+🧩 在 TunneldeDev/Tunnelde-plugin-tunnelde-mcp 创建并合并 PR #1
 
-📌 在 TunneldeDev/Tunnelde 创建分支 codex/fix-native-monitor-sampling 与 deps/russh-0.65.4
+🛠️ 在 quyansiyuanwang/Quyan-AppServer 创建并合并 PR #430，并合并 PR #429
 
-📌 在 quyansiyuanwang/Quyan-AppServer 合并 PR #428，并新建 PR #429
+🌿 在 TunneldeDev/Tunnelde 创建 codex/issue-468-panel-lifecycle-diagnostics 分支
 <!-- ACTIVITY_END -->
 
 ---
