@@ -60,14 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🏗️ 完成 feature-x 分支核心模块重构，拆分 1200 行大文件为 4 个独立模块，已 push 到 origin/feature-x
+🎯 在 TunneldeDev/Tunnelde 创建 codex/enforce-development-rules 和 codex/fix-forwarding-layout-windows 两个分支
 
-🐛 修复 Issue #482 登录态过期后重定向死循环问题，PR #491 已提交待 review
-✅ 合并 PR #487 统一 API 错误码规范，同步更新 6 处调用方与接口文档
+🔀 在 TunneldeDev/Tunnelde 合并 PR #628、#629 并创建对应 PR
 
-📝 补充 utils/date.ts 单元测试，覆盖率从 42% 提升至 91%，commit 4a2f1c3
+📦 在 quyansiyuanwang/Quyan-AppServer 创建 PR #431
 
-🚀 线上回滚预案演练完成，验证 v2.3.1 热修流程可在 8 分钟内恢复服务
+🌿 在 TunneldeDev/Tunnelde 创建 feat/declarative-multiselect 分支，在 Tunnelde-plugin-tunnelde-mcp 创建 feat/multiselect-and-slugs 分支
+
+🚀 在 Tunnelde-hub 创建 feat/catalogue-tunnelde-mcp-1.22.0 分支
 <!-- ACTIVITY_END -->
 
 ---
