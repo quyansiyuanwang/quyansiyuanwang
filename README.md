@@ -60,15 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🎯 在 TunneldeDev/Tunnelde 创建 codex/enforce-development-rules 和 codex/fix-forwarding-layout-windows 两个分支
+🚀 在 TunneldeDev/Tunnelde 创建分支 codex/http-mixed-proxy 并提交 PR #632，已合并
 
-🔀 在 TunneldeDev/Tunnelde 合并 PR #628、#629 并创建对应 PR
+🔧 在 TunneldeDev/Tunnelde 提交并合并 PR #630、#631，推进开发规则与 Windows 转发布局修复
 
-📦 在 quyansiyuanwang/Quyan-AppServer 创建 PR #431
+🐛 在 TunneldeDev/TunneldeDebugger 创建并合并 PR #17
 
-🌿 在 TunneldeDev/Tunnelde 创建 feat/declarative-multiselect 分支，在 Tunnelde-plugin-tunnelde-mcp 创建 feat/multiselect-and-slugs 分支
+📦 在 quyansiyuanwang/Quyan-AppServer 创建 PR #432，补充标签，并合并 PR #431
 
-🚀 在 Tunnelde-hub 创建 feat/catalogue-tunnelde-mcp-1.22.0 分支
+🧹 在 TunneldeDev/Tunnelde 创建分支 codex/enforce-development-rules 和 codex/fix-forwarding-layout-windows
 <!-- ACTIVITY_END -->
 
 ---
