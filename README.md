@@ -60,15 +60,13 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🚀 在 TunneldeDev/Tunnelde 创建分支 codex/http-mixed-proxy 并提交 PR #632，已合并
+🔧 创建分支 codex/fix-glib-variant-unsoundness，用于修复 TunneldeDev/Tunnelde 的 glib variant 相关问题
 
-🔧 在 TunneldeDev/Tunnelde 提交并合并 PR #630、#631，推进开发规则与 Windows 转发布局修复
+🚀 在 quyansiyuanwang/Quyan-AppServer 创建并合并 PR #434、#435，并为两者打标签
+✅ 在 TunneldeDev/Tunnelde 合并 PR #637、#638、#639，关闭对应 Issue #633、#634、#635
 
-🐛 在 TunneldeDev/TunneldeDebugger 创建并合并 PR #17
-
-📦 在 quyansiyuanwang/Quyan-AppServer 创建 PR #432，补充标签，并合并 PR #431
-
-🧹 在 TunneldeDev/Tunnelde 创建分支 codex/enforce-development-rules 和 codex/fix-forwarding-layout-windows
+🐛 修复 TunneldeDev/Tunnelde Issue #633 文件编辑样式与遮盖问题
+✨ 解决 TunneldeDev/Tunnelde Issue #634 插件禁用/启用按钮需求和 Issue #635 停靠预览按钮指引问题
 <!-- ACTIVITY_END -->
 
 ---
