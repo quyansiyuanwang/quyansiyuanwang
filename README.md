@@ -60,13 +60,12 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔧 创建分支 codex/fix-glib-variant-unsoundness，用于修复 TunneldeDev/Tunnelde 的 glib variant 相关问题
+🔀 在 TunneldeDev/Tunnelde 合并 PR #646、#644、#643、#642、#641
 
-🚀 在 quyansiyuanwang/Quyan-AppServer 创建并合并 PR #434、#435，并为两者打标签
-✅ 在 TunneldeDev/Tunnelde 合并 PR #637、#638、#639，关闭对应 Issue #633、#634、#635
+🌿 创建分支 codex/635-preview-undock-button、codex/fix-issue-633、codex/native-resource-release-admission
+✅ 关闭 Issue #468：native workspace 与 API 推广跟踪，20 项检查全部完成，v2.11.0 已发布
 
-🐛 修复 TunneldeDev/Tunnelde Issue #633 文件编辑样式与遮盖问题
-✨ 解决 TunneldeDev/Tunnelde Issue #634 插件禁用/启用按钮需求和 Issue #635 停靠预览按钮指引问题
+📦 提交 PR #646、#644、#643、#642
 <!-- ACTIVITY_END -->
 
 ---
