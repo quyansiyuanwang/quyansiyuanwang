@@ -60,12 +60,13 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 TunneldeDev/Tunnelde 合并 PR #646、#644、#643、#642、#641
+🔧 在 TunneldeDev/Tunnelde 合并 PR #661 和 #660
 
-🌿 创建分支 codex/635-preview-undock-button、codex/fix-issue-633、codex/native-resource-release-admission
-✅ 关闭 Issue #468：native workspace 与 API 推广跟踪，20 项检查全部完成，v2.11.0 已发布
+🔌 在 TunneldeDev/Tunnelde-plugin-sdk 合并 PR #1
 
-📦 提交 PR #646、#644、#643、#642
+🤖 在 TunneldeDev/Tunnelde-plugin-tunnelde-mcp 合并 PR #2
+
+🌿 创建分支 codex/fix-pane-resizing 在 TunneldeDev/Tunnelde
 <!-- ACTIVITY_END -->
 
 ---
