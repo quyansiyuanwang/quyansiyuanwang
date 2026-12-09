@@ -60,13 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔧 在 TunneldeDev/Tunnelde 合并 PR #661 和 #660
+🔀 在 TunneldeDev/Tunnelde 创建 codex/plugin-frontend-foundation、codex/shared-filter-autocomplete、codex/marketplace-filter-search 三个分支
 
-🔌 在 TunneldeDev/Tunnelde-plugin-sdk 合并 PR #1
+🚀 在 TunneldeDev/Tunnelde-plugin-sdk 创建 codex/plugin-frontend-foundation 分支
 
-🤖 在 TunneldeDev/Tunnelde-plugin-tunnelde-mcp 合并 PR #2
+📦 在 TunneldeDev/Tunnelde 提交并合并 PR #662、#663、#664
 
-🌿 创建分支 codex/fix-pane-resizing 在 TunneldeDev/Tunnelde
+🛠️ 在 quyansiyuanwang/Quyan-AppServer 提交并合并 PR #440、#441，另提交 PR #442
+
+🏷️ 为 quyansiyuanwang/Quyan-AppServer 的 PR #440 添加多次标签
 <!-- ACTIVITY_END -->
 
 ---
