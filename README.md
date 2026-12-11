@@ -52,7 +52,7 @@ const developer = {
 ## 📊 GitHub Stats
 
 <!-- STATS_START -->
-📊 57 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
+📊 58 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
 <!-- STATS_END -->
 
 ---
@@ -60,15 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 TunneldeDev/Tunnelde-hub 审查 PR #124 并合并 PR #127、#128、#129
+🚀 在 TunneldeDev/Tunnelde 连续创建并合并 PR #672–#676、#677、#678，完成多轮功能合入
 
-🧩 在 TunneldeDev/Tunnelde 创建分支 codex/plugin-frontend-acceptance、codex/plugin-settings-tree，并创建/合并 PR #666、#667
+🌿 在 quyansiyuanwang/Tunnelde 创建 codex/settings-navigation-json、codex/settings-tree-indent-guides、codex/generated-file-policy 等分支
 
-🛠️ 在 TunneldeDev/Tunnelde-plugin-prettier 创建分支 codex/prettier-settings，创建并合并 PR #2、#3
+🧩 在 TunneldeDev/Tunnelde 创建 codex/option-letter-shortcuts、codex/plugin-install-cancel 分支，推进快捷键与插件安装取消相关改动
 
-🌿 在 TunneldeDev/Tunnelde-hub 创建分支 codex/retire-utility-plugins
+📦 在 TunneldeDev/Tunnelde-plugin-prettier 初始化 main 与 codex/prettier 分支，启动 prettier 插件工作
 
-📦 在 quyansiyuanwang/Quyan-AppServer 创建分支 codex/archive-bandwidth
+🔧 在 quyansiyuanwang/Tunnelde 创建并关闭 PR #1，完成一次仓库侧流程验证
 <!-- ACTIVITY_END -->
 
 ---
