@@ -52,7 +52,7 @@ const developer = {
 ## 📊 GitHub Stats
 
 <!-- STATS_START -->
-📊 58 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
+📊 60 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
 <!-- STATS_END -->
 
 ---
@@ -60,15 +60,14 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🚀 在 TunneldeDev/Tunnelde 连续创建并合并 PR #672–#676、#677、#678，完成多轮功能合入
+🚀 在 TunneldeDev/Tunnelde 集中创建了 9 个新 PR（#683–#690）
+✅ 合并了 TunneldeDev/Tunnelde 的 4 个 PR（#679–#682）
 
-🌿 在 quyansiyuanwang/Tunnelde 创建 codex/settings-navigation-json、codex/settings-tree-indent-guides、codex/generated-file-policy 等分支
+🔌 在 Tunnelde-plugin-sdk 创建 PR #2，在 Tunnelde-plugin-prettier 创建 PR #4
 
-🧩 在 TunneldeDev/Tunnelde 创建 codex/option-letter-shortcuts、codex/plugin-install-cancel 分支，推进快捷键与插件安装取消相关改动
+🌿 在 quyansiyuanwang/Tunnelde 创建分支 codex/file-size-and-structure 和 codex/markdown-view-menu
 
-📦 在 TunneldeDev/Tunnelde-plugin-prettier 初始化 main 与 codex/prettier 分支，启动 prettier 插件工作
-
-🔧 在 quyansiyuanwang/Tunnelde 创建并关闭 PR #1，完成一次仓库侧流程验证
+🖥️ 在 TunneldeDev/Tunnelde 创建分支 codex/fix-terminal-focus-rendering
 <!-- ACTIVITY_END -->
 
 ---
