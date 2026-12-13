@@ -60,14 +60,14 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🚀 在 TunneldeDev/Tunnelde 集中创建了 9 个新 PR（#683–#690）
-✅ 合并了 TunneldeDev/Tunnelde 的 4 个 PR（#679–#682）
-
-🔌 在 Tunnelde-plugin-sdk 创建 PR #2，在 Tunnelde-plugin-prettier 创建 PR #4
-
-🌿 在 quyansiyuanwang/Tunnelde 创建分支 codex/file-size-and-structure 和 codex/markdown-view-menu
-
-🖥️ 在 TunneldeDev/Tunnelde 创建分支 codex/fix-terminal-focus-rendering
+- 
+🚀 在 TunneldeDev/Tunnelde 合并 PR #693、#694、#695、#697、#698
+- 
+📝 在 TunneldeDev/Tunnelde 创建 PR #697、#698、#699
+- 
+🌿 在 quyansiyuanwang/Tunnelde 创建分支 codex/settings-integration-check、codex/application-locales、codex/project-neutral-docs
+- 
+🔌 在 quyansiyuanwang/Tunnelde-plugin-sdk 创建分支 codex/plugin-localization
 <!-- ACTIVITY_END -->
 
 ---
