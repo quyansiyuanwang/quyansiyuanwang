@@ -52,7 +52,7 @@ const developer = {
 ## 📊 GitHub Stats
 
 <!-- STATS_START -->
-📊 60 repos · ⭐ 33 stars · 👥 13 followers · 💻 Top: Python
+📊 60 repos · ⭐ 33 stars · 👥 14 followers · 💻 Top: Python
 <!-- STATS_END -->
 
 ---
@@ -60,14 +60,10 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-- 
-🚀 在 TunneldeDev/Tunnelde 合并 PR #693、#694、#695、#697、#698
-- 
-📝 在 TunneldeDev/Tunnelde 创建 PR #697、#698、#699
-- 
-🌿 在 quyansiyuanwang/Tunnelde 创建分支 codex/settings-integration-check、codex/application-locales、codex/project-neutral-docs
-- 
-🔌 在 quyansiyuanwang/Tunnelde-plugin-sdk 创建分支 codex/plugin-localization
+🚀 在 quyansiyuanwang/Tunnelde 创建了 4 个分支：codex/doc-01-macos-update、codex/tool-01-complete-check、codex/ci-02-post-merge-checks、codex/ci-05-rust-test-selection
+
+📝 在 TunneldeDev/Tunnelde 创建并合并了 PR #736（无标题）
+✅ 在 TunneldeDev/Tunnelde 合并了 PR #725（无标题）
 <!-- ACTIVITY_END -->
 
 ---
