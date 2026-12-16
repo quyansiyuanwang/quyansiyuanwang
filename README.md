@@ -60,11 +60,10 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 合并了 TunneldeDev/.github 的 PR #1 和 TunneldeDev/Tunnelde 的 PR #744
+🔀 在 TunneldeDev/Tunnelde 合并了 PR #745
+🆕 在 TunneldeDev/Tunnelde 创建了 PR #745 和 #746
 
-📝 创建了 TunneldeDev/.github 的 PR #1 和 TunneldeDev/Tunnelde 的 PR #744
-
-🌿 在 TunneldeDev/Tunnelde-hub 创建了分支 feat/studio-themes-1.22.0
+🌿 在 quyansiyuanwang/Tunnelde 创建了分支 perf/ci-runtime（用于优化 CI 运行时间）
 <!-- ACTIVITY_END -->
 
 ---
