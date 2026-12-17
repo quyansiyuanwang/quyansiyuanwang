@@ -60,10 +60,14 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 TunneldeDev/Tunnelde 合并了 PR #745
-🆕 在 TunneldeDev/Tunnelde 创建了 PR #745 和 #746
+📝 创建 PR #753 到 TunneldeDev/Tunnelde
 
-🌿 在 quyansiyuanwang/Tunnelde 创建了分支 perf/ci-runtime（用于优化 CI 运行时间）
+🔀 在 quyansiyuanwang/Tunnelde 创建 codex/windows-security-mode-error 和 codex/marketplace-loading 两个分支
+✅ 合并 PR #748（TOTP settings）、#749（terminal preview）、#750（marketplace loading）、#751、#752 到 TunneldeDev/Tunnelde
+
+💬 评论 Issue #747 说明已由 #748/#749/#750 替代，并关闭相关 PR #747
+
+🌿 在 TunneldeDev/Tunnelde-plugin-studio-themes 创建 feat/theme-library-1.22.0 分支，并创建 fix/plugin-row-action-styles、fix/native-external-file-drop 分支
 <!-- ACTIVITY_END -->
 
 ---
