@@ -60,15 +60,15 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 TunneldeDev/Tunnelde 创建并合入 PR #771–#776（均为无标题），全部于 2026/12/18 完成合并
+🔀 合并了 PR #788、#789、#790、#791、#792、#793 及 #794（TunneldeDev/Tunnelde）
 
-🛠️ 在 TunneldeDev/TunneldeDebugger 创建并合入 PR #22，并于同日新建分支 feat/silver-tunnel-icon
+🚧 创建了 PR #788 至 #796 系列，其中 #795、#796 在 12/20 新建
 
-📄 在 TunneldeDev/.github 新建分支 docs/silver-tunnel-icon
+🌿 在 quyansiyuanwang/Tunnelde 创建了 fix/ssh-config-identity-import、fix/plugin-context-activation、codex/webdav-s3-sync-backup、codex/plugin-installed-order、codex/sftp-transfer-throughput 五个分支
 
-🌿 在 quyansiyuanwang/Tunnelde 新建分支 codex/ux26-plugins 与 codex/ux26-monitor（2026/12/17）
+📅 工作集中在 12/18-12/20，12/20 完成了 #793、#794 的合并并开启 #795、#796
 
-📦 2026/12/18 还合入了 TunneldeDev/Tunnelde 的 PR #770
+📌 核心仓库为 TunneldeDev/Tunnelde，个人仓库 quyansiyuanwang/Tunnelde 同步推进分支开发
 <!-- ACTIVITY_END -->
 
 ---
