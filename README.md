@@ -60,15 +60,11 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 合并了 PR #788、#789、#790、#791、#792、#793 及 #794（TunneldeDev/Tunnelde）
+📦 在 quyansiyuanwang/Tunnelde 创建了 codex/server-command-dialog、codex/connection-client-settings、codex/connection-methods 三个分支（12/19）
 
-🚧 创建了 PR #788 至 #796 系列，其中 #795、#796 在 12/20 新建
-
-🌿 在 quyansiyuanwang/Tunnelde 创建了 fix/ssh-config-identity-import、fix/plugin-context-activation、codex/webdav-s3-sync-backup、codex/plugin-installed-order、codex/sftp-transfer-throughput 五个分支
-
-📅 工作集中在 12/18-12/20，12/20 完成了 #793、#794 的合并并开启 #795、#796
-
-📌 核心仓库为 TunneldeDev/Tunnelde，个人仓库 quyansiyuanwang/Tunnelde 同步推进分支开发
+🗂️ 在 quyansiyuanwang/Tunnelde 创建了 codex/file-operation-undo（12/18）、codex/file-directory-tree、codex/setup-rust-toolchain 分支
+⚡ 在 quyansiyuanwang/Tunnelde 创建了 codex/quick-commands-plugin 和 codex/development-workflow-skills 分支（12/19）
+✅ 合并了 TunneldeDev/Tunnelde 的 PR #812（12/20，无标题）
 <!-- ACTIVITY_END -->
 
 ---
