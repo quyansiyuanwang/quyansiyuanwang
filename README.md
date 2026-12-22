@@ -60,11 +60,12 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-📦 在 quyansiyuanwang/Tunnelde 创建了 codex/server-command-dialog、codex/connection-client-settings、codex/connection-methods 三个分支（12/19）
+🌿 在 quyansiyuanwang/Tunnelde 创建 6 个功能分支：codex/file-manager-undo-fixes、codex/overview-ux、codex/process-port-monitoring、codex/settings-hierarchy、codex/server-overview-panels、codex/connection-experience
 
-🗂️ 在 quyansiyuanwang/Tunnelde 创建了 codex/file-operation-undo（12/18）、codex/file-directory-tree、codex/setup-rust-toolchain 分支
-⚡ 在 quyansiyuanwang/Tunnelde 创建了 codex/quick-commands-plugin 和 codex/development-workflow-skills 分支（12/19）
-✅ 合并了 TunneldeDev/Tunnelde 的 PR #812（12/20，无标题）
+🚀 在 TunneldeDev/Tunnelde 创建 PR #831 和 PR #832（均无标题）
+✅ 在 TunneldeDev/Tunnelde 合并 PR #827、PR #828、PR #829、PR #830、PR #831、PR #832（均无标题）
+
+📅 合并集中在 2026/12/21–12/22，分支创建集中在 2026/12/20
 <!-- ACTIVITY_END -->
 
 ---
