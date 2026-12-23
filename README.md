@@ -60,12 +60,14 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🌿 在 quyansiyuanwang/Tunnelde 创建 6 个功能分支：codex/file-manager-undo-fixes、codex/overview-ux、codex/process-port-monitoring、codex/settings-hierarchy、codex/server-overview-panels、codex/connection-experience
+📦 在 TunneldeDev/Tunnelde 集中合并 12 个 PR：#841、#842、#843、#845、#846、#847、#848、#850、#851、#852、#853、#854
 
-🚀 在 TunneldeDev/Tunnelde 创建 PR #831 和 PR #832（均无标题）
-✅ 在 TunneldeDev/Tunnelde 合并 PR #827、PR #828、PR #829、PR #830、PR #831、PR #832（均无标题）
+🌿 在 quyansiyuanwang/Tunnelde 新建分支 codex/rdp-surface-resume、codex/segmented-radio-keyboard、codex/rdp-keyboard-toolbar-return
 
-📅 合并集中在 2026/12/21–12/22，分支创建集中在 2026/12/20
+🚀 在 TunneldeDev/Tunnelde 创建并合并 PR #853，同时创建 PR #854
+
+🧹 关闭 TunneldeDev/Tunnelde 的 PR #840
+⚠️ 所提及的 PR 均无标题，无 commit 详情，均来自 2026/12/22–12/23
 <!-- ACTIVITY_END -->
 
 ---
