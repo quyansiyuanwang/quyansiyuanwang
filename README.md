@@ -60,14 +60,11 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-📦 在 TunneldeDev/Tunnelde 集中合并 12 个 PR：#841、#842、#843、#845、#846、#847、#848、#850、#851、#852、#853、#854
+🔀 在 TunneldeDev/Tunnelde 合并了 PR #860、#861、#863、#864 和 #862
 
-🌿 在 quyansiyuanwang/Tunnelde 新建分支 codex/rdp-surface-resume、codex/segmented-radio-keyboard、codex/rdp-keyboard-toolbar-return
+🌿 在 quyansiyuanwang/Tunnelde 创建了 codex/debug-version-test 和 codex/rdp-resize-recovery 两个分支
 
-🚀 在 TunneldeDev/Tunnelde 创建并合并 PR #853，同时创建 PR #854
-
-🧹 关闭 TunneldeDev/Tunnelde 的 PR #840
-⚠️ 所提及的 PR 均无标题，无 commit 详情，均来自 2026/12/22–12/23
+💬 在 TunneldeDev/Tunnelde 的 Issue #862 评论，指出两处与贡献规范不一致，并提到 PR base SHA 为 1e9feccc 而 dev 已更新到 3acae665
 <!-- ACTIVITY_END -->
 
 ---
