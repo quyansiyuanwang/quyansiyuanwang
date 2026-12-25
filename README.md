@@ -60,11 +60,13 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 TunneldeDev/Tunnelde 合并了 PR #860、#861、#863、#864 和 #862
+🚀 在 quyansiyuanwang/Tunnelde 创建了 codex/host-workspace、codex/fix-macos-cross-cli、codex/quick-commands-independent 三个分支
 
-🌿 在 quyansiyuanwang/Tunnelde 创建了 codex/debug-version-test 和 codex/rdp-resize-recovery 两个分支
+🔀 在 TunneldeDev/Tunnelde 创建并合并了 PR #867、#869、#872，另创建了 PR #870、#871 待处理
 
-💬 在 TunneldeDev/Tunnelde 的 Issue #862 评论，指出两处与贡献规范不一致，并提到 PR base SHA 为 1e9feccc 而 dev 已更新到 3acae665
+🔌 在 TunneldeDev/Tunnelde-hub 创建并合并了 PR #132
+
+🧩 在 TunneldeDev/Tunnelde-plugin-template 创建并合并了 PR #2 和 PR #3
 <!-- ACTIVITY_END -->
 
 ---
