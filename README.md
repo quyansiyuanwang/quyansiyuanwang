@@ -60,13 +60,13 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔧 在 quyansiyuanwang/Tunnelde 创建分支 codex/husky-commit-msg-hook，用于配置 husky 提交信息钩子
+🔀 在 TunneldeDev/Tunnelde 合并 PR #885、#886，并创建对应分支 codex/host-drag-reorder 与 codex/fix-command-completion-delete
 
-🚀 在 quyansiyuanwang/Quyan-AppServer 创建并合并了 PR #448（无标题）
+📦 在 TunneldeDev/Tunnelde-hub 合并 PR #135、#136、#137，涉及分支 codex/register-legacy-icons
 
-🚀 在 quyansiyuanwang/Quyan-AppServer 创建并合并了 PR #447（无标题）
+🎨 在 TunneldeDev/Tunnelde-plugin-application-icons 创建 main 分支及 codex/rename-application-icons
 
-🌿 在 quyansiyuanwang/Tunnelde 创建分支 codex/workspace-preview-default，用于默认工作区预览相关改动
+🧪 在 quyansiyuanwang/Tunnelde 创建 fix/application-icons-fixtures 与 codex/forwarding-batch-import 分支
 <!-- ACTIVITY_END -->
 
 ---
