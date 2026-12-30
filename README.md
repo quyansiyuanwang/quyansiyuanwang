@@ -60,13 +60,10 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 quyansiyuanwang/Tunnelde 创建了分支 verify/beta5-windows-terminal
-✅ 合并了 TunneldeDev/Tunnelde 的 PR #900（无标题）
+🚀 在 quyansiyuanwang/Tunnelde 创建分支 test/hoisted-xterm-canvas、fix/history-panel-usability、perf/terminal-output-scan
+✅ 在 TunneldeDev/Tunnelde 合并 PR #901–#906
 
-📝 创建了 TunneldeDev/Tunnelde 的 PR #900（无标题）
-✅ 合并了 TunneldeDev/Tunnelde 的 PR #899（无标题）
-
-📝 创建了 TunneldeDev/Tunnelde 的 PR #899（无标题）
+📬 在 TunneldeDev/Tunnelde 创建 PR #902–#906（均无标题）
 <!-- ACTIVITY_END -->
 
 ---
