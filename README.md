@@ -60,10 +60,12 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🚀 在 quyansiyuanwang/Tunnelde 创建分支 test/hoisted-xterm-canvas、fix/history-panel-usability、perf/terminal-output-scan
-✅ 在 TunneldeDev/Tunnelde 合并 PR #901–#906
+🔀 在 quyansiyuanwang/Tunnelde 创建了 4 个分支：fix/deps-jsdom-parser、feat/ssh-reconnect-history、feat/shortcut-inspector、test/windows-terminal-restore
 
-📬 在 TunneldeDev/Tunnelde 创建 PR #902–#906（均无标题）
+🚀 在 TunneldeDev/Tunnelde 创建并合并了 PR #915 至 #922，共 8 个 PR（均无标题）
+✅ 完成 PR #913、#914 的合并（TunneldeDev/Tunnelde）
+
+📌 PR #915–#922 全部走完「创建 → 合并」流程，当天闭环
 <!-- ACTIVITY_END -->
 
 ---
