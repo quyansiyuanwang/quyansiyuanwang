@@ -52,7 +52,7 @@ const developer = {
 ## 📊 GitHub Stats
 
 <!-- STATS_START -->
-📊 60 repos · ⭐ 33 stars · 👥 14 followers · 💻 Top: Python
+📊 61 repos · ⭐ 33 stars · 👥 14 followers · 💻 Top: Python
 <!-- STATS_END -->
 
 ---
@@ -60,12 +60,11 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 quyansiyuanwang/Tunnelde 创建了 4 个分支：fix/deps-jsdom-parser、feat/ssh-reconnect-history、feat/shortcut-inspector、test/windows-terminal-restore
+🔀 在 quyansiyuanwang/Tunnelde 创建了 test/windows-mount-startup、feat/terminal-tab-alias、qa/macos-restart-ownership-2150、fix/forwarding-habit-persistence、fix/ignore-qa-only-promotions 等多个分支
+✅ 在 TunneldeDev/Tunnelde 创建并合并了 PR #923、#924、#926（标题均为“无标题”）
 
-🚀 在 TunneldeDev/Tunnelde 创建并合并了 PR #915 至 #922，共 8 个 PR（均无标题）
-✅ 完成 PR #913、#914 的合并（TunneldeDev/Tunnelde）
-
-📌 PR #915–#922 全部走完「创建 → 合并」流程，当天闭环
+🌐 在 TunneldeDev/Tunnelde-web 创建并合并了 PR #16、#17（标题均为“无标题”）
+✅ 在 TunneldeDev/Tunnelde-web 合并了 PR #14、#15（标题均为“无标题”）
 <!-- ACTIVITY_END -->
 
 ---
@@ -95,7 +94,7 @@ const developer = {
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=quyansiyuanwang&color=58A6FF&style=flat-square)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-58A6FF?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-January%202027-58A6FF?style=flat-square)
 
 ⭐️ From [quyansiyuanwang](https://github.com/quyansiyuanwang)
 
