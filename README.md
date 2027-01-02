@@ -60,11 +60,11 @@ const developer = {
 ## 🔥 Recent Activity
 
 <!-- ACTIVITY_START -->
-🔀 在 quyansiyuanwang/Tunnelde 创建了 test/windows-mount-startup、feat/terminal-tab-alias、qa/macos-restart-ownership-2150、fix/forwarding-habit-persistence、fix/ignore-qa-only-promotions 等多个分支
-✅ 在 TunneldeDev/Tunnelde 创建并合并了 PR #923、#924、#926（标题均为“无标题”）
+🔀 在 quyansiyuanwang/Tunnelde-web 创建了 fix/published-review、fix/guide-controls、fix/hub-resilient、fix/history-pins 四个分支
+✅ 在 TunneldeDev/Tunnelde 合并了 PR #932、#933、#934
+✅ 在 TunneldeDev/Tunnelde-web 合并了 PR #27
 
-🌐 在 TunneldeDev/Tunnelde-web 创建并合并了 PR #16、#17（标题均为“无标题”）
-✅ 在 TunneldeDev/Tunnelde-web 合并了 PR #14、#15（标题均为“无标题”）
+📝 同期创建了 PR #932、#933、#934（Tunnelde）与 PR #27（Tunnelde-web），均无标题
 <!-- ACTIVITY_END -->
 
 ---
